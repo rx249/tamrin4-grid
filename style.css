@@ -1,0 +1,38 @@
+.container {
+    width: 50%;
+    margin: 1% auto;
+    display: grid;
+    grid-template-columns:  1fr 1fr 1fr;
+    
+    gap:1%;  
+    aspect-ratio: 1/1;
+    grid-auto-flow: column;
+    
+
+}
+.container > * {
+    background-color: lightcoral;
+    align-items: center;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    /* margin: 1%;  */
+    font-family: Arial, Helvetica, sans-serif;
+
+
+
+
+
+}
+
+.container > *:hover {
+    background-color: lightgreen;
+}
+
+.wide {
+    grid-row: span 3;
+
+}
+.wider {
+    grid-row: span 2;
+}
